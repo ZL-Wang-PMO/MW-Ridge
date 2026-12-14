@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+astropy
+joblib
+emcee
+Pillow
+jupyterlab
+ipykernel
